@@ -33,3 +33,5 @@ main > section > h2 { margin-bottom: 2rem; }
 .stats span { color: var(--muted); }
 section .snippet .copy { z-index: 1; }
 @media (max-width: 420px) { .docnav { gap: 1rem; } .docnav ul { gap: 1.1rem; } .docnav .navbar-link { letter-spacing: .05rem; } }
+.docnav button { flex: none; }
+@media (max-width: 549px) { .mode-text { display: none; } .docnav button { font-size: 16px; min-width: 34px; padding: 0; } }

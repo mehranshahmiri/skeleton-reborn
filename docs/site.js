@@ -6,7 +6,12 @@
   function isDark() {
     return root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
   }
-  function label() { toggle.textContent = isDark() ? 'Light' : 'Dark'; }
+  function label() {
+    var next = isDark() ? 'light' : 'dark';
+    toggle.innerHTML = (next === 'light' ? '&#9728;' : '&#9790;') + '<span class="mode-text"> ' + (next === 'light' ? 'Light' : 'Dark') + ' mode</span>';
+    toggle.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+    toggle.title = 'Switch to ' + next + ' mode';
+  }
   try { var saved = localStorage.getItem('theme'); if (saved) root.dataset.theme = saved; } catch (e) {}
   toggle.hidden = false;
   label();
