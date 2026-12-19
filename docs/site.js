@@ -39,7 +39,8 @@
     });
     return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
   }
-  document.getElementById('accent').addEventListener('input', function (e) {
+  var picker = document.getElementById('accent');
+  if (picker) picker.addEventListener('input', function (e) {
     var accent = e.target.value;
     var on = luminance(accent) > 0.179 ? '#111111' : '#ffffff';
     root.style.setProperty('--accent', accent);

@@ -16,7 +16,7 @@ All credit for the design and the idea is his.
 - Raleway is self hosted, so no requests go to third parties
 - normalize.css replaced by a few lines of reset inside `skeleton.css`
 
-Documentation: https://mehranshahmiri.github.io/skeleton-reborn/
+Website: https://mehranshahmiri.github.io/skeleton-reborn/ - documentation: https://mehranshahmiri.github.io/skeleton-reborn/docs/
 
 ## New in 3.1
 
@@ -53,5 +53,5 @@ Keep the `fonts/` folder next to `css/`. Open `index.html` to see the elements.
 
 ## License
 
-[MIT](LICENSE.md). Copyright 2011-2014 Dave Gamache, 2026 Mehran Shahmiri.
+[MIT](LICENSE.md). Copyright 2011-2014 Dave Gamache, 2026 [Mehran Shahmiri](https://mehranshahmiri.com).
 Raleway is under the [SIL Open Font License](fonts/OFL.txt).
