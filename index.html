@@ -7,20 +7,65 @@
   <meta name="description" content="A tiny responsive CSS boilerplate. A community continuation of Skeleton by Dave Gamache.">
   <link rel="stylesheet" href="css/skeleton.css">
   <link rel="icon" type="image/png" href="images/favicon.png">
+  <style>
+    /* Styles for this demo page only */
+    html { scroll-behavior: smooth; }
+    main > h1 { margin-top: 8rem; }
+    section { padding-top: 1rem; }
+    section > h2 { font-size: 2.6rem; letter-spacing: -.05rem; }
+    nav a { display: inline-block; margin-right: 2rem; font-size: 11px; font-weight: 600; letter-spacing: .2rem; text-transform: uppercase; text-decoration: none; line-height: 3; }
+    .demo-grid .row > * { margin-bottom: 1rem; padding: .8rem 0; text-align: center; font-size: 1.2rem; background: var(--code-bg); border: 1px solid var(--border); border-radius: var(--radius); }
+  </style>
 </head>
 <body>
   <main class="container">
-    <h1 style="margin-top: 8rem">Skeleton Reborn</h1>
+    <h1>Skeleton Reborn</h1>
     <p>A tiny responsive CSS boilerplate. One file, no build step, no JavaScript.</p>
     <a class="button button-primary" href="https://github.com/mehranshahmiri/skeleton-reborn">Get it on GitHub</a>
+    <a class="button" href="https://github.com/mehranshahmiri/skeleton-reborn/archive/refs/heads/master.zip">Download zip</a>
+    <nav aria-label="On this page"><a href="#start">Start</a><a href="#grid">Grid</a><a href="#type">Type</a><a href="#forms">Forms</a><a href="#theme">Theming</a></nav>
     <hr>
 
-    <h4>Grid</h4>
-    <div class="row"><div class="one-third column"><p><strong>One third</strong><br>Columns stack on small screens.</p></div><div class="two-thirds column"><p><strong>Two thirds</strong><br>The same class names as Skeleton 2, now laid out with flexbox.</p></div></div>
-    <div class="row"><div class="six columns"><p><code>six columns</code></p></div><div class="six columns"><p><code>six columns</code></p></div></div>
+    <section id="start">
+    <h2>Getting started</h2>
+    <p>Copy the <code>css</code> and <code>fonts</code> folders into your project and add one line:</p>
+    <pre><code>&lt;link rel="stylesheet" href="css/skeleton.css"&gt;</code></pre>
+    </section>
     <hr>
 
-    <h4>Form</h4>
+    <section id="grid">
+    <h2>Grid</h2>
+    <p>Twelve columns that stack on screens narrower than 550px. The class names are the same as in Skeleton 2.</p>
+    <div class="demo-grid">
+        <div class="row"><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div></div>
+        <div class="row"><div class="two columns">2</div><div class="ten columns">10</div></div>
+        <div class="row"><div class="four columns">4</div><div class="eight columns">8</div></div>
+        <div class="row"><div class="six columns">6</div><div class="six columns">6</div></div>
+        <div class="row"><div class="twelve columns">12</div></div>
+        <div class="row"><div class="one-third column">one third</div><div class="one-third column">one third</div><div class="one-third column">one third</div></div>
+        <div class="row"><div class="six columns offset-by-six">six, offset by six</div></div>
+    </div>
+    </section>
+    <hr>
+
+    <section id="type">
+    <h2>Typography and buttons</h2>
+    <div class="row">
+      <div class="six columns">
+        <h1>Heading 1</h1><h2>Heading 2</h2><h3>Heading 3</h3><h4>Heading 4</h4><h5>Heading 5</h5><h6>Heading 6</h6>
+      </div>
+      <div class="six columns">
+        <p>Body text is set in Raleway with <strong>bold</strong>, <em>italic</em> and <a href="#type">link</a> styles.</p>
+        <ul><li>Unordered item</li><li>Another item</li></ul>
+        <ol><li>Ordered item</li><li>Another item</li></ol>
+        <button type="button" class="button-primary">Primary</button> <button type="button">Default</button> <button type="button" disabled>Disabled</button>
+      </div>
+    </div>
+    </section>
+    <hr>
+
+    <section id="forms">
+    <h2>Forms</h2>
     <form>
       <div class="row">
         <div class="six columns"><label for="email">Your email</label><input class="u-full-width" type="email" placeholder="you@example.com" id="email"></div>
@@ -30,14 +75,18 @@
       <label><input type="checkbox" checked> <span class="label-body">Send a copy to yourself</span></label>
       <input class="button-primary" type="submit" value="Submit"> <button type="reset">Clear</button>
     </form>
+    </section>
     <hr>
 
-    <h4>Table and code</h4>
+    <section id="theme">
+    <h2>Theming</h2>
+    <p>Override a few variables. Dark mode follows the visitor's device, or set <code>data-theme="dark"</code> or <code>"light"</code> on <code>&lt;html&gt;</code>.</p>
     <table class="u-full-width">
       <thead><tr><th>Setting</th><th>Variable</th></tr></thead>
       <tbody><tr><td>Accent colour</td><td><code>--accent</code></td></tr><tr><td>Page width</td><td><code>--container</code></td></tr></tbody>
     </table>
     <pre><code>:root { --accent: #ff7a59; }</code></pre>
+    </section>
     <hr>
     <p>Based on <a href="http://getskeleton.com">Skeleton</a> by Dave Gamache. MIT licensed.</p>
   </main>
