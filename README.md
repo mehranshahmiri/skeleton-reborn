@@ -16,6 +16,13 @@ All credit for the design and the idea is his.
 - Raleway is self hosted, so no requests go to third parties
 - normalize.css replaced by a few lines of reset inside `skeleton.css`
 
+Documentation: https://mehranshahmiri.github.io/skeleton-reborn/
+
+## New in 3.1
+
+Navbar, auto grid, cards, alerts, badges, accordion, switch, range, progress, popover, blockquote,
+keyboard keys, more utilities, a documentation site and a landing page example. All HTML and CSS.
+
 ## Getting started
 
 ```sh

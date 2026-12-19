@@ -3,92 +3,248 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Skeleton Reborn</title>
-  <meta name="description" content="A tiny responsive CSS boilerplate. A community continuation of Skeleton by Dave Gamache.">
+  <title>Skeleton Reborn: a tiny responsive CSS boilerplate</title>
+  <meta name="description" content="A tiny responsive CSS boilerplate with dark mode and no build step. A community continuation of Skeleton by Dave Gamache.">
   <link rel="stylesheet" href="css/skeleton.css">
+  <link rel="stylesheet" href="docs/site.css">
   <link rel="icon" type="image/png" href="images/favicon.png">
-  <style>
-    /* Styles for this demo page only */
-    html { scroll-behavior: smooth; }
-    main > h1 { margin-top: 8rem; }
-    section { padding-top: 1rem; }
-    section > h2 { font-size: 2.6rem; letter-spacing: -.05rem; }
-    nav a { display: inline-block; margin-right: 2rem; font-size: 11px; font-weight: 600; letter-spacing: .2rem; text-transform: uppercase; text-decoration: none; line-height: 3; }
-    .demo-grid .row > * { margin-bottom: 1rem; padding: .8rem 0; text-align: center; font-size: 1.2rem; background: var(--code-bg); border: 1px solid var(--border); border-radius: var(--radius); }
-  </style>
 </head>
 <body>
-  <main class="container">
+  <header class="container hero u-center">
+    <p><span class="badge">Version 3.1</span></p>
     <h1>Skeleton Reborn</h1>
-    <p>A tiny responsive CSS boilerplate. One file, no build step, no JavaScript.</p>
-    <a class="button button-primary" href="https://github.com/mehranshahmiri/skeleton-reborn">Get it on GitHub</a>
-    <a class="button" href="https://github.com/mehranshahmiri/skeleton-reborn/archive/refs/heads/master.zip">Download zip</a>
-    <nav aria-label="On this page"><a href="#start">Start</a><a href="#grid">Grid</a><a href="#type">Type</a><a href="#forms">Forms</a><a href="#theme">Theming</a></nav>
-    <hr>
+    <p class="lead">A tiny responsive CSS boilerplate, brought up to date.<br>No build step, no JavaScript, dark mode included.</p>
+    <a class="button button-primary" href="https://github.com/mehranshahmiri/skeleton-reborn/archive/refs/heads/master.zip">Download</a>
+    <a class="button" href="https://github.com/mehranshahmiri/skeleton-reborn">GitHub</a>
+  </header>
 
-    <section id="start">
-    <h2>Getting started</h2>
-    <p>Copy the <code>css</code> and <code>fonts</code> folders into your project and add one line:</p>
-    <pre><code>&lt;link rel="stylesheet" href="css/skeleton.css"&gt;</code></pre>
-    </section>
-    <hr>
-
-    <section id="grid">
-    <h2>Grid</h2>
-    <p>Twelve columns that stack on screens narrower than 550px. The class names are the same as in Skeleton 2.</p>
-    <div class="demo-grid">
-        <div class="row"><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div></div>
-        <div class="row"><div class="two columns">2</div><div class="ten columns">10</div></div>
-        <div class="row"><div class="four columns">4</div><div class="eight columns">8</div></div>
-        <div class="row"><div class="six columns">6</div><div class="six columns">6</div></div>
-        <div class="row"><div class="twelve columns">12</div></div>
-        <div class="row"><div class="one-third column">one third</div><div class="one-third column">one third</div><div class="one-third column">one third</div></div>
-        <div class="row"><div class="six columns offset-by-six">six, offset by six</div></div>
+  <nav class="navbar" aria-label="Documentation">
+    <div class="container docnav">
+      <ul class="navbar-list">
+        <li><a class="navbar-link" href="#start">Start</a></li>
+        <li><a class="navbar-link" href="#grid">Grid</a></li>
+        <li><a class="navbar-link" href="#type">Type</a></li>
+        <li><a class="navbar-link" href="#buttons">Buttons</a></li>
+        <li><a class="navbar-link" href="#forms">Forms</a></li>
+        <li><a class="navbar-link" href="#components">Components</a></li>
+        <li><a class="navbar-link" href="#tables">Tables</a></li>
+        <li><a class="navbar-link" href="#utilities">Utilities</a></li>
+        <li><a class="navbar-link" href="#theming">Theming</a></li>
+      </ul>
+      <button type="button" id="theme" hidden>Theme</button>
     </div>
-    </section>
-    <hr>
+  </nav>
 
-    <section id="type">
-    <h2>Typography and buttons</h2>
-    <div class="row">
-      <div class="six columns">
-        <h1>Heading 1</h1><h2>Heading 2</h2><h3>Heading 3</h3><h4>Heading 4</h4><h5>Heading 5</h5><h6>Heading 6</h6>
-      </div>
-      <div class="six columns">
-        <p>Body text is set in Raleway with <strong>bold</strong>, <em>italic</em> and <a href="#type">link</a> styles.</p>
-        <ul><li>Unordered item</li><li>Another item</li></ul>
-        <ol><li>Ordered item</li><li>Another item</li></ol>
-        <button type="button" class="button-primary">Primary</button> <button type="button">Default</button> <button type="button" disabled>Disabled</button>
-      </div>
+  <main class="container">
+
+<section id="start">
+<h2>Getting started</h2>
+<p class="lead">One stylesheet and two font files. Nothing to install or compile.</p>
+<div class="snippet"><pre><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;css/skeleton.css&quot;&gt;</code></pre></div><p>Copy <code>css/</code> and <code>fonts/</code> into your project, or start from an example: <a href="examples/landing.html">landing page</a>.</p><div class="u-grid"><div class="card"><h5>Light</h5><p>About 15 KB before compression, with comments.</p></div><div class="card"><h5>Plain HTML</h5><p>Elements look right before you add a single class.</p></div><div class="card"><h5>Yours</h5><p>Theme it with a handful of CSS variables.</p></div></div>
+</section>
+
+<section id="grid">
+<h2>Grid</h2>
+<p class="lead">Twelve columns in a 960px container. They stack below 550px.</p>
+<div class="demo-grid">
+<div class="row"><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div><div class="one column">1</div></div>
+<div class="row"><div class="two columns">2</div><div class="ten columns">10</div></div>
+<div class="row"><div class="three columns">3</div><div class="nine columns">9</div></div>
+<div class="row"><div class="four columns">4</div><div class="eight columns">8</div></div>
+<div class="row"><div class="five columns">5</div><div class="seven columns">7</div></div>
+<div class="row"><div class="six columns">6</div><div class="six columns">6</div></div>
+<div class="row"><div class="twelve columns">12</div></div>
+<div class="row"><div class="one-third column">one-third</div><div class="two-thirds column">two-thirds</div></div>
+<div class="row"><div class="one-half column offset-by-one-half">offset-by-one-half</div></div>
+</div><div class="snippet"><pre><code>&lt;div class=&quot;container&quot;&gt;
+  &lt;div class=&quot;row&quot;&gt;
+    &lt;div class=&quot;four columns&quot;&gt;Sidebar&lt;/div&gt;
+    &lt;div class=&quot;eight columns&quot;&gt;Content&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre></div><h5>Auto grid</h5><p>No column counting: cards fill the space and wrap on their own.</p><div class="demo">
+<div class="u-grid" style="--min: 160px">
+  <div class="card">One</div>
+  <div class="card">Two</div>
+  <div class="card">Three</div>
+  <div class="card">Four</div>
+</div>
+</div>
+<div class="snippet"><pre><code>&lt;div class=&quot;u-grid&quot; style=&quot;--min: 160px&quot;&gt;
+  &lt;div class=&quot;card&quot;&gt;One&lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;Two&lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;Three&lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;Four&lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+</section>
+
+<section id="type">
+<h2>Typography</h2>
+<p class="lead">Raleway, sized in rem, with headings that scale with the screen.</p>
+<div class="row"><div class="six columns"><p class="h h1">Heading 1</p><p class="h h2">Heading 2</p><p class="h h3">Heading 3</p><p class="h h4">Heading 4</p><p class="h h5">Heading 5</p><p class="h h6">Heading 6</p></div><div class="six columns"><p>Body text with <strong>bold</strong>, <em>italic</em>, <a href="#type">a link</a>, <code>code</code> and <kbd>Ctrl</kbd> + <kbd>K</kbd>.</p><blockquote>A small stylesheet you can read in one sitting is one you can change.</blockquote><ul><li>Unordered list<ul><li>Nested item</li></ul></li><li>Second item</li></ul><ol><li>Ordered list</li><li>Second item</li></ol></div></div>
+</section>
+
+<section id="buttons">
+<h2>Buttons</h2>
+<p class="lead">Any button, submit input or link with the button class.</p>
+<div class="demo">
+<button class="button-primary">Primary</button>
+<button>Default</button>
+<a class="button" href="#buttons">Link button</a>
+<button disabled>Disabled</button>
+</div>
+<div class="snippet"><pre><code>&lt;button class=&quot;button-primary&quot;&gt;Primary&lt;/button&gt;
+&lt;button&gt;Default&lt;/button&gt;
+&lt;a class=&quot;button&quot; href=&quot;#buttons&quot;&gt;Link button&lt;/a&gt;
+&lt;button disabled&gt;Disabled&lt;/button&gt;</code></pre></div>
+</section>
+
+<section id="forms">
+<h2>Forms</h2>
+<p class="lead">Full width with one class, with switches, ranges and progress bars included.</p>
+<div class="demo">
+<form onsubmit="return false">
+  <div class="row">
+    <div class="six columns">
+      <label for="email">Your email</label>
+      <input class="u-full-width" type="email" id="email" placeholder="you@example.com">
     </div>
-    </section>
-    <hr>
+    <div class="six columns">
+      <label for="why">Reason</label>
+      <select class="u-full-width" id="why"><option>Say hello</option><option>Report a bug</option></select>
+    </div>
+  </div>
+  <label for="msg">Message</label>
+  <textarea class="u-full-width" id="msg"></textarea>
+  <label><input type="checkbox" checked> <span class="label-body">Send me a copy</span></label>
+  <label><input type="checkbox" role="switch" checked> <span class="label-body">Email updates</span></label>
+  <label for="vol">Volume</label>
+  <input type="range" id="vol">
+  <progress value="65" max="100" aria-label="Upload progress">65%</progress>
+  <input class="button-primary" type="submit" value="Send">
+</form>
+</div>
+<div class="snippet"><pre><code>&lt;form onsubmit=&quot;return false&quot;&gt;
+  &lt;div class=&quot;row&quot;&gt;
+    &lt;div class=&quot;six columns&quot;&gt;
+      &lt;label for=&quot;email&quot;&gt;Your email&lt;/label&gt;
+      &lt;input class=&quot;u-full-width&quot; type=&quot;email&quot; id=&quot;email&quot; placeholder=&quot;you@example.com&quot;&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;six columns&quot;&gt;
+      &lt;label for=&quot;why&quot;&gt;Reason&lt;/label&gt;
+      &lt;select class=&quot;u-full-width&quot; id=&quot;why&quot;&gt;&lt;option&gt;Say hello&lt;/option&gt;&lt;option&gt;Report a bug&lt;/option&gt;&lt;/select&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;label for=&quot;msg&quot;&gt;Message&lt;/label&gt;
+  &lt;textarea class=&quot;u-full-width&quot; id=&quot;msg&quot;&gt;&lt;/textarea&gt;
+  &lt;label&gt;&lt;input type=&quot;checkbox&quot; checked&gt; &lt;span class=&quot;label-body&quot;&gt;Send me a copy&lt;/span&gt;&lt;/label&gt;
+  &lt;label&gt;&lt;input type=&quot;checkbox&quot; role=&quot;switch&quot; checked&gt; &lt;span class=&quot;label-body&quot;&gt;Email updates&lt;/span&gt;&lt;/label&gt;
+  &lt;label for=&quot;vol&quot;&gt;Volume&lt;/label&gt;
+  &lt;input type=&quot;range&quot; id=&quot;vol&quot;&gt;
+  &lt;progress value=&quot;65&quot; max=&quot;100&quot; aria-label=&quot;Upload progress&quot;&gt;65%&lt;/progress&gt;
+  &lt;input class=&quot;button-primary&quot; type=&quot;submit&quot; value=&quot;Send&quot;&gt;
+&lt;/form&gt;</code></pre></div>
+</section>
 
-    <section id="forms">
-    <h2>Forms</h2>
-    <form>
-      <div class="row">
-        <div class="six columns"><label for="email">Your email</label><input class="u-full-width" type="email" placeholder="you@example.com" id="email"></div>
-        <div class="six columns"><label for="why">Reason</label><select class="u-full-width" id="why"><option>Say hello</option><option>Report a bug</option></select></div>
-      </div>
-      <label for="msg">Message</label><textarea class="u-full-width" id="msg"></textarea>
-      <label><input type="checkbox" checked> <span class="label-body">Send a copy to yourself</span></label>
-      <input class="button-primary" type="submit" value="Submit"> <button type="reset">Clear</button>
-    </form>
-    </section>
-    <hr>
+<section id="components">
+<h2>Components</h2>
+<p class="lead">New in Skeleton Reborn. HTML and CSS only.</p>
+<h5>Alerts</h5><div class="demo">
+<div class="alert">Heads up: a neutral note.</div>
+<div class="alert is-success">Saved.</div>
+<div class="alert is-warning">Your trial ends soon.</div>
+<div class="alert is-danger">That did not work.</div>
+</div>
+<div class="snippet"><pre><code>&lt;div class=&quot;alert&quot;&gt;Heads up: a neutral note.&lt;/div&gt;
+&lt;div class=&quot;alert is-success&quot;&gt;Saved.&lt;/div&gt;
+&lt;div class=&quot;alert is-warning&quot;&gt;Your trial ends soon.&lt;/div&gt;
+&lt;div class=&quot;alert is-danger&quot;&gt;That did not work.&lt;/div&gt;</code></pre></div><h5>Badges</h5><div class="demo">
+<span class="badge">New</span>
+<span class="badge is-success">Live</span>
+<span class="badge is-warning">Beta</span>
+<span class="badge is-danger">Removed</span>
+</div>
+<div class="snippet"><pre><code>&lt;span class=&quot;badge&quot;&gt;New&lt;/span&gt;
+&lt;span class=&quot;badge is-success&quot;&gt;Live&lt;/span&gt;
+&lt;span class=&quot;badge is-warning&quot;&gt;Beta&lt;/span&gt;
+&lt;span class=&quot;badge is-danger&quot;&gt;Removed&lt;/span&gt;</code></pre></div><h5>Accordion</h5><div class="demo">
+<details>
+  <summary>Does it need JavaScript?</summary>
+  <p>No.</p>
+</details>
+<details>
+  <summary>Can I use it commercially?</summary>
+  <p>Yes, it is MIT licensed.</p>
+</details>
+</div>
+<div class="snippet"><pre><code>&lt;details&gt;
+  &lt;summary&gt;Does it need JavaScript?&lt;/summary&gt;
+  &lt;p&gt;No.&lt;/p&gt;
+&lt;/details&gt;
+&lt;details&gt;
+  &lt;summary&gt;Can I use it commercially?&lt;/summary&gt;
+  &lt;p&gt;Yes, it is MIT licensed.&lt;/p&gt;
+&lt;/details&gt;</code></pre></div><h5>Popover</h5><div class="demo">
+<button popovertarget="hello">Open popover</button>
+<div id="hello" popover>
+  <h5>Hello</h5>
+  <p>This uses the browser's popover attribute. Press Escape to close.</p>
+</div>
+</div>
+<div class="snippet"><pre><code>&lt;button popovertarget=&quot;hello&quot;&gt;Open popover&lt;/button&gt;
+&lt;div id=&quot;hello&quot; popover&gt;
+  &lt;h5&gt;Hello&lt;/h5&gt;
+  &lt;p&gt;This uses the browser&#x27;s popover attribute. Press Escape to close.&lt;/p&gt;
+&lt;/div&gt;</code></pre></div>
+</section>
 
-    <section id="theme">
-    <h2>Theming</h2>
-    <p>Override a few variables. Dark mode follows the visitor's device, or set <code>data-theme="dark"</code> or <code>"light"</code> on <code>&lt;html&gt;</code>.</p>
-    <table class="u-full-width">
-      <thead><tr><th>Setting</th><th>Variable</th></tr></thead>
-      <tbody><tr><td>Accent colour</td><td><code>--accent</code></td></tr><tr><td>Page width</td><td><code>--container</code></td></tr></tbody>
-    </table>
-    <pre><code>:root { --accent: #ff7a59; }</code></pre>
-    </section>
-    <hr>
-    <p>Based on <a href="http://getskeleton.com">Skeleton</a> by Dave Gamache. MIT licensed.</p>
+<section id="tables">
+<h2>Tables</h2>
+<p class="lead">Clean rows. Wrap wide tables in <code>.u-scroll</code>.</p>
+<div class="demo">
+<div class="u-scroll">
+  <table class="u-full-width">
+    <thead><tr><th>Name</th><th>Role</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Asha</td><td>Design</td><td><span class="badge is-success">Active</span></td></tr>
+      <tr><td>Ravi</td><td>Code</td><td><span class="badge is-warning">Away</span></td></tr>
+    </tbody>
+  </table>
+</div>
+</div>
+<div class="snippet"><pre><code>&lt;div class=&quot;u-scroll&quot;&gt;
+  &lt;table class=&quot;u-full-width&quot;&gt;
+    &lt;thead&gt;&lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Role&lt;/th&gt;&lt;th&gt;Status&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;&lt;td&gt;Asha&lt;/td&gt;&lt;td&gt;Design&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;badge is-success&quot;&gt;Active&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;Ravi&lt;/td&gt;&lt;td&gt;Code&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;badge is-warning&quot;&gt;Away&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+&lt;/div&gt;</code></pre></div>
+</section>
+
+<section id="utilities">
+<h2>Utilities</h2>
+<p class="lead">Small helpers.</p>
+<div class="u-scroll"><table class="u-full-width"><thead><tr><th>Class</th><th>What it does</th></tr></thead><tbody><tr><td><code>u-full-width</code></td><td>Stretch to the parent</td></tr><tr><td><code>u-max-full-width</code></td><td>Never wider than the parent</td></tr><tr><td><code>u-pull-left / u-pull-right</code></td><td>Float to a side</td></tr><tr><td><code>u-cf</code></td><td>Clear floats</td></tr><tr><td><code>u-center</code></td><td>Centre text</td></tr><tr><td><code>u-muted</code></td><td>Secondary text</td></tr><tr><td><code>u-scroll</code></td><td>Scroll sideways when too wide</td></tr><tr><td><code>u-grid</code></td><td>Auto fitting grid</td></tr><tr><td><code>u-sr-only</code></td><td>For screen readers only</td></tr></tbody></table></div>
+</section>
+
+<section id="theming">
+<h2>Theming</h2>
+<p class="lead">Try an accent colour, then copy the CSS.</p>
+<label for="accent">Accent colour</label><input type="color" id="accent" value="#33c3f0"><div class="snippet"><pre><code id="themecss">:root {
+  --accent: #33c3f0;
+  --accent-hover: #33c3f0;
+  --on-accent: #111111;
+}</code></pre></div><p>Other variables: <code>--font</code> <code>--bg</code> <code>--text</code> <code>--link</code> <code>--border</code> <code>--radius</code> <code>--container</code>. Dark mode follows the device; force it with <code>data-theme</code> on <code>&lt;html&gt;</code>.</p>
+</section>
+
   </main>
+
+  <footer class="container u-center u-muted">
+    <hr>
+    <p>A community continuation of <a href="http://getskeleton.com">Skeleton</a> by Dave Gamache, not affiliated with or endorsed by its author.</p>
+    <p><a href="https://github.com/mehranshahmiri/skeleton-reborn/blob/master/LICENSE.md">MIT licence</a>. Copyright 2011-2014 Dave Gamache, 2026 Mehran Shahmiri.</p>
+  </footer>
+  <script src="docs/site.js"></script>
 </body>
 </html>

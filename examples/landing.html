@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Landing page example</title>
+  <link rel="stylesheet" href="../css/skeleton.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <ul class="navbar-list">
+        <li><a class="navbar-link" href="#" aria-current="page">Home</a></li>
+        <li><a class="navbar-link" href="#features">Features</a></li>
+        <li><a class="navbar-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <header class="container u-center" style="padding-top: 10rem; padding-bottom: 8rem">
+    <h1>Say what you do in one line</h1>
+    <p class="u-muted">Then say why it matters in another.</p>
+    <a class="button button-primary" href="#contact">Get started</a>
+  </header>
+  <main class="container">
+    <div id="features" class="u-grid">
+      <div class="card"><h5>Fast</h5><p>Describe the first thing people get.</p></div>
+      <div class="card"><h5>Simple</h5><p>Describe the second.</p></div>
+      <div class="card"><h5>Honest</h5><p>Describe the third.</p></div>
+    </div>
+    <hr>
+    <form id="contact" onsubmit="return false">
+      <label for="email">Your email</label>
+      <input type="email" id="email" placeholder="you@example.com">
+      <input class="button-primary" type="submit" value="Keep me posted">
+    </form>
+  </main>
+</body>
+</html>
